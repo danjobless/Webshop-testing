@@ -1,2 +1,6 @@
 # Webshop-testing
-https://intern.demoshopping.ru/
+Я протестировал интернет-магазин https://intern.demoshopping.ru/ и подготовил различные виды документации по тестированию:
+### •План тестирования - ([типы,методы,уровни](https://docs.google.com/spreadsheets/d/1T_BZbxdvXmULe-nfYdOBR7K5hAxVy_SR/edit?gid=1406292513#gid=1406292513)) ([анализ требований и макета](https://docs.google.com/spreadsheets/d/1ApwBZGsGf7ZDFnFz6W1EopvfiEEAJq0j/edit?gid=1677406108#gid=1677406108)) ([тестовые данные для регистрации](https://docs.google.com/spreadsheets/d/16_LqYFmTEYKaqxqfR6kXhcXSLtxJbpcf/edit?gid=1163324611#gid=1163324611)) ([тестовые данные для фильтрации и сортировки](https://docs.google.com/spreadsheets/d/15s0UwlFsfh0k96QrZOG1JMgmI6IMvBKa/edit?gid=624547027#gid=624547027)) ([тестовые данные для оплаты](https://docs.google.com/spreadsheets/d/14QgJktKDBgOrwEQffanQfJwf3Mmp6_AJ/edit?gid=330018968#gid=330018968))
+### •[Чек-листы](https://docs.google.com/spreadsheets/d/15MSongE9HZYarxrB2eN77OxoUusqXnmC/edit?gid=290906429#gid=290906429) - для тестирования регистрации, авторизации и корзины покупок.
+### •[Тест-кейсы](https://drive.google.com/drive/folders/1h5cgmgbpPoDSipaeqvIArH9UMlI7-RWA) через TestIT для тестирования каталога, корзины, авторизации и регистрации.
+### •[Баг репорты](https://drive.google.com/drive/folders/1Y5HwrlAzCABFl0yd4NCNuV-Bv6JAgAgT) через Jira.
